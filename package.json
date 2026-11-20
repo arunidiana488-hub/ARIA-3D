@@ -1,0 +1,1 @@
+{"name":"aria-3d","version":"1.0.0","private":true,"scripts":{"dev":"next dev","build":"next build","start":"next start","test":"node --test"},"dependencies":{"next":"^15.5.0","pg":"^8.23.1","react":"^19.0.0","react-dom":"^19.0.0"}}

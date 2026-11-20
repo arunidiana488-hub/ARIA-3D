@@ -1,0 +1,31 @@
+﻿node_modules/
+.next/
+.env
+.env.*
+!.env.example
+*.log
+respaldo_*/
+respaldo_diseno_*/
+*.bak
+*.zip
+
+# Archivos locales y respaldos
+estructura_actual.json
+estructura_aria3d.csv
+revision-aria3d.txt
+revision-frontend.txt
+*.sql
+*.dump
+*.backup
+repository.danado.txt
+
+# Archivos privados
+.env
+.env.*
+!.env.example
+
+# Dependencias y compilacion
+node_modules/
+.next/
+app/api/data/*.backup.js
+app/api/data/*.backup.txt
