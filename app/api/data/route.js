@@ -1,7 +1,7 @@
-import {
+﻿import {
   obtenerDatos, registrarRecurso, registrarCompra, registrarCotizacion,
   registrarPedido, registrarPago, entregarPedido, consumirRecurso,
-  registrarGasto, registrarCliente, registrarProducto, guardarConfiguracion
+  registrarGasto, registrarCliente, registrarProducto, guardarConfiguracion, eliminarRegistro
 } from '../../../lib/repository.js';
 
 export const runtime = 'nodejs';
@@ -20,6 +20,7 @@ export async function POST(request) {
   try {
     const { action, payload } = await request.json();
     switch (action) {
+      case 'delete': await eliminarRegistro(payload); break;
       case 'resource': await registrarRecurso(payload); break;
       case 'purchase': await registrarCompra(payload); break;
       case 'quote': await registrarCotizacion(payload); break;
@@ -39,3 +40,4 @@ export async function POST(request) {
     return Response.json({ error: error.message }, { status: 400 });
   }
 }
+
