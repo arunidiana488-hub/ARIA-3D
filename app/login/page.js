@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import { useState } from 'react';
 
@@ -24,7 +24,7 @@ export default function Login() {
             if (res.ok) {
                 window.location.href = '/';
             } else {
-                setError('Usuario o contrasena incorrectos.');
+                setError(res.status === 429 ? 'Demasiados intentos. Espera 15 minutos.' : res.status === 503 ? 'Servicio temporalmente no disponible.' : 'Usuario o contrasena incorrectos.');
             }
         } catch {
             setError('No se pudo conectar. Intenta nuevamente.');
